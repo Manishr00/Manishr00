@@ -6,6 +6,7 @@
 
 # &#127760; Socials &amp; Credentials:
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manishr00)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-manishr00-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishr00/)
 [![Trailblazer](https://img.shields.io/badge/Trailblazer-marai51-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/marai51)
 [![Notes Repo](https://img.shields.io/badge/salesforce--notes-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://github.com/Manishr00/salesforce-notes)
 
