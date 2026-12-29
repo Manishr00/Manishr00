@@ -32,6 +32,15 @@
 ![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20Completed%20%7C%20%232%20Monthly%20(3%2C790%20XP)-00A1E0?style=for-the-badge)
 ![Learn LWC](https://img.shields.io/badge/Learn%20LWC-In%20Progress%20%7C%20Lvl%205%20Iron%20(351%20XP)-0A66C2?style=for-the-badge)
 
+# &#128640; Continuous Learning (Cloud Prism):
+![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20%7C%20%232%20Global%20(3%2C790%20XP)-00A1E0?style=for-the-badge)
+![Learn LWC](https://img.shields.io/badge/Learn%20LWC-In%20Progress%20%7C%20%2317%20All--Time%20(351%20XP)-0A66C2?style=for-the-badge)
+
+<p align="center">
+  <img src="./assets/learn-apex.png" alt="Learn Apex - #2 Global Leaderboard (3,790 XP)" width="48%" />
+  <img src="./assets/learn-lwc.png" alt="Learn LWC - Level 5 Iron (351 XP)" width="48%" />
+</p>
+
 # &#128187; Tech Stack:
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
