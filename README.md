@@ -1,8 +1,8 @@
 # &#128171; About Me:
-&#128301; I am **Manish Rai**, Salesforce Developer (4.5+ yrs) at Wipro &middot; **Triple Star Ranger** (318 Badges &middot; 160,650 Points &middot; 35 Trails) &middot; **Agentblazer Champion &#39;25**<br>
+&#128301; I am **Manish Rai**, Salesforce Developer (4.5+ yrs) at Wipro (L1: Jul 2022 - Mar 2024 &middot; L2: Apr 2024 - Present) &middot; **MuleSoft Mentor** &middot; **Triple Star Ranger** (318 Badges &middot; 160,650 Points &middot; 35 Trails) &middot; **Agentblazer Champion &#39;25**<br>
 &#127793; Sharpening **Async Apex**, **LWC**, **Integrations**, **Copado DevOps**, and **Agentforce** for 2027 Senior Salesforce Developer / GCC roles<br>
 &#128109; Building [`salesforce-notes`](https://github.com/Manishr00/salesforce-notes) &mdash; dual-track practice logs (interview baseline + production `USER_MODE` / `Finalizer` / `SaveResult`) &amp; PowerShell sync automation<br>
-&#128172; Ask me about **Service Cloud**, **Apex / Queueable / Finalizer**, **Data Loader CLI v67 (JWT)**, **Copado**, **Data 360**, and **MuleSoft**
+&#128172; Ask me about **Service Cloud**, **L3 RCA &amp; SLA Support**, **Apex / Queueable / Finalizer**, **Data Loader CLI (v54/v65/v67 JWT)**, **Copado**, **Data 360**, and **MuleSoft**
 
 # &#127760; Socials &amp; Credentials:
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manishr00)
@@ -15,11 +15,17 @@
 - Salesforce Certified Data 360 Consultant *(Maint. due Dec 3, 2027)*
 - Salesforce Certified MuleSoft Developer *(Maint. due Dec 3, 2027)*
 - Salesforce Certified Platform Administrator *(Maint. due Apr 16, 2027)*
-- Salesforce Certified Platform Developer *(Maint. due Dec 3, 2027)*
+- Salesforce Certified Platform Developer I *(Maint. due Dec 3, 2027)*
 - Salesforce Certified Agentforce Specialist *(Active)*
 - Salesforce Accredited Agentforce Consumer Goods Professional *(Active)*
 - Salesforce Certified Platform Foundations *(Active)*
 - Salesforce Certified AI Associate *(Retired Feb 2026)*
+
+# &#128188; Experience &amp; Impact:
+- **Wipro &mdash; Edward Jones** *(Nov 2023 - Present)*: L3 Service Cloud production engineering across 5+ integrated systems; resolved **200+ incidents** within SLA; upgraded **Data Loader CLI v54 &rarr; v65**; Apex, Batch/Queueable, Record-Triggered Flows &amp; Agentforce.
+- **Wipro &mdash; Yokogawa** *(Aug 2022 - Oct 2023)*: Pardot campaign migration &amp; automation; standardized reusable templates reducing rollout time by **40%**; connector sync troubleshooting &amp; operational dashboards.
+- **Recognition:** You Inspire Us Award (FY 25-26) &middot; **18 Winner&#39;s Circle Awards** &middot; Project Appreciation (FY 23-24) &middot; **MuleSoft Mentor** (mentored 6 developers to MuleSoft Certified Developer).
+- **Education:** B.Tech, Mechanical Engineering &mdash; Dr. A.P.J. Abdul Kalam Technical University *(Jul 2018 - Jul 2022)*
 
 # &#128187; Tech Stack:
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
