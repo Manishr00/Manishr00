@@ -11,36 +11,25 @@
 
 ---
 
-### Positioning
-- **Senior Salesforce Developer (5 yrs framed)** focused on **Lightning Web Components (LWC)**, **Apex &amp; Async Architecture**, **REST/SOAP &amp; MuleSoft integrations**, and **Git/Copado release engineering**.
+- **Senior Salesforce Developer (5 years)** specializing in **Lightning Web Components (LWC)**, **Apex &amp; Async Architecture**, **REST/SOAP &amp; MuleSoft integrations**, and **Git/Copado release engineering**.
 - **Enterprise Delivery:** Architected and shipped Service Cloud flows, integration pipelines, Data Loader CLI automation (v54/v65/v67 JWT), and Pardot campaign systems.
 - **Credentials:** **7x Active Salesforce Certified** (Data 360 Consultant, MuleSoft Developer, Platform Developer I, Platform Administrator, Agentforce Specialist, Consumer Goods Cloud, Platform Foundations) &middot; **Triple Star Ranger** (318 badges) &middot; **Agentblazer Champion &#39;25**.
 - **Mentorship:** Official **MuleSoft Mentor** &mdash; coached 6 engineers to MuleSoft Certified Developer certification.
 
 ### Hands-On Engineering &amp; Git Workflow
-| Pillar | What I Build &amp; Back With Code |
-| :--- | :--- |
-| **LWC &amp; UI** | Reactive components, JavaScript/HTML/CSS patterns, wire/imperative data flows, and active **Learn LWC** drills. |
-| **Apex &amp; Async** | Bulkified triggers, Queueable/Finalizer chains, governor-limit engineering; **Learn Apex** 100% completed (823/821 tasks, #2 Global). |
-| **Integrations** | REST/SOAP APIs, MuleSoft (Anypoint Studio), External Client Apps &amp; JWT auth, payload validation, and **Data 360** / **Agentforce**. |
-| **Git &amp; DevOps** | Branch-and-merge PR automation via **Git**, **GitHub CLI (`gh`)**, **PowerShell**, **Salesforce CLI (`sf`)**, and **Copado** pipelines. |
+- **LWC &amp; UI:** Reactive components, JavaScript/HTML/CSS patterns, wire/imperative data flows, and active **Learn LWC** drills.
+- **Apex &amp; Async:** Bulkified triggers, Queueable/Finalizer chains, and governor-limit engineering &mdash; **Learn Apex** 100% completed (823/821 tasks, #2 Global).
+- **Integrations:** REST/SOAP APIs, MuleSoft (Anypoint Studio), External Client Apps &amp; JWT auth, payload validation, and **Data 360** / **Agentforce**.
+- **Git &amp; DevOps:** Branch-and-merge PR automation via **Git**, **GitHub CLI (`gh`)**, **PowerShell**, **Salesforce CLI (`sf`)**, and **Copado** pipelines.
 
 ### Cloud Prism Proof
 ![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20%7C%20%232%20Global%20(3%2C790%20XP)-00A1E0?style=for-the-badge)
 ![Learn LWC](https://img.shields.io/badge/Learn%20LWC-In%20Progress%20%7C%20%2317%20All--Time%20(351%20XP)-0A66C2?style=for-the-badge)
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="./assets/learn-apex.png" alt="Learn Apex - 100% completed, #2 Global (3,790 XP)" /><br/>
-      <sub><b>Learn Apex</b> &mdash; 100% completed &middot; #2 Global</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="./assets/learn-lwc.png" alt="Learn LWC - Level 5 Iron (351 XP)" /><br/>
-      <sub><b>Learn LWC</b> &mdash; Level 5 Iron &middot; #17 All-Time</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Manishr00/Manishr00/main/assets/learn-apex.png" alt="Learn Apex - 100% completed, #2 Global (3,790 XP)" width="48%" />
+  <img src="https://raw.githubusercontent.com/Manishr00/Manishr00/main/assets/learn-lwc.png" alt="Learn LWC - Level 5 Iron (351 XP)" width="48%" />
+</p>
 
 ### Stack &amp; Tooling
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
