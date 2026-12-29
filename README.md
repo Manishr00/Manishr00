@@ -1,16 +1,16 @@
-# ðŸ’« About Me:
-ðŸ”­ I am **Manish Rai**, Salesforce Developer (4.5+ yrs) at Wipro Â· **Triple Star Ranger** (318 Badges Â· 160,650 Points Â· 35 Trails) Â· **Agentblazer Champion '25**<br>
-ðŸŒ± Sharpening **Async Apex**, **LWC**, **Integrations**, **Copado DevOps**, and **Agentforce** for 2027 Senior Salesforce Developer / GCC roles<br>
-ðŸ‘¯ Building [`salesforce-notes`](https://github.com/Manishr00/salesforce-notes) â€” dual-track practice logs (interview baseline + production `USER_MODE` / `Finalizer` / `SaveResult`) & PowerShell sync automation<br>
-ðŸ’¬ Ask me about **Service Cloud**, **Apex / Queueable / Finalizer**, **Data Loader CLI v67 (JWT)**, **Copado**, **Data 360**, and **MuleSoft**
+# &#128171; About Me:
+&#128301; I am **Manish Rai**, Salesforce Developer (4.5+ yrs) at Wipro &middot; **Triple Star Ranger** (318 Badges &middot; 160,650 Points &middot; 35 Trails) &middot; **Agentblazer Champion &#39;25**<br>
+&#127793; Sharpening **Async Apex**, **LWC**, **Integrations**, **Copado DevOps**, and **Agentforce** for 2027 Senior Salesforce Developer / GCC roles<br>
+&#128109; Building [`salesforce-notes`](https://github.com/Manishr00/salesforce-notes) &mdash; dual-track practice logs (interview baseline + production `USER_MODE` / `Finalizer` / `SaveResult`) &amp; PowerShell sync automation<br>
+&#128172; Ask me about **Service Cloud**, **Apex / Queueable / Finalizer**, **Data Loader CLI v67 (JWT)**, **Copado**, **Data 360**, and **MuleSoft**
 
-# ðŸŒ Socials & Credentials:
+# &#127760; Socials &amp; Credentials:
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manishr00)
 [![Trailblazer](https://img.shields.io/badge/Trailblazer-marai51-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/marai51)
 [![Notes Repo](https://img.shields.io/badge/salesforce--notes-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://github.com/Manishr00/salesforce-notes)
 
-# ðŸ… Trailhead & Certifications (8):
-- **Rank:** Triple Star Ranger Â· **318** Badges Â· **160,650** Points Â· **35** Trails Â· **Agentblazer Champion '25**
+# &#127941; Trailhead &amp; Certifications (8):
+- **Rank:** Triple Star Ranger &middot; **318** Badges &middot; **160,650** Points &middot; **35** Trails &middot; **Agentblazer Champion &#39;25**
 - Salesforce Certified Data 360 Consultant *(Maint. due Dec 3, 2027)*
 - Salesforce Certified MuleSoft Developer *(Maint. due Dec 3, 2027)*
 - Salesforce Certified Platform Administrator *(Maint. due Apr 16, 2027)*
@@ -20,7 +20,7 @@
 - Salesforce Certified Platform Foundations *(Active)*
 - Salesforce Certified AI Associate *(Retired Feb 2026)*
 
-# ðŸ’» Tech Stack:
+# &#128187; Tech Stack:
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -31,18 +31,18 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-# ðŸ“Š GitHub Stats:
+# &#128202; GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Manishr00&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Manishr00&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Manishr00&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## ðŸ† GitHub Trophies
+## &#127942; GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Manishr00&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### âœï¸ Random Dev Quote
+### &#9997;&#65039; Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### ðŸ” Top Contributed Repo
+### &#128285; Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Manishr00&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 <p align="center">
