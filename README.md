@@ -17,14 +17,14 @@
 - **Mentorship:** Official **MuleSoft Mentor** &mdash; coached 6 engineers to MuleSoft Certified Developer certification.
 
 ### Hands-On Engineering &amp; Git Workflow
-- **LWC &amp; UI:** Reactive components, JavaScript/HTML/CSS patterns, wire/imperative data flows, and active **Learn LWC** drills.
-- **Apex &amp; Async:** Bulkified triggers, Queueable/Finalizer chains, and governor-limit engineering &mdash; **Learn Apex** 100% completed (823/821 tasks, #2 Global).
+- **LWC &amp; UI:** Reactive components, JavaScript/HTML/CSS patterns, wire/imperative data flows, and active [Learn LWC](https://www.learn-lwc.com/profile) drills.
+- **Apex &amp; Async:** Bulkified triggers, Queueable/Finalizer chains, and governor-limit engineering &mdash; [Learn Apex](https://www.learn-apex.com/leaderboard/xp?t=global) 100% completed (823/821 tasks, #2 Global).
 - **Integrations:** REST/SOAP APIs, MuleSoft (Anypoint Studio), External Client Apps &amp; JWT auth, payload validation, and **Data 360** / **Agentforce**.
 - **Git &amp; DevOps:** Branch-and-merge PR automation via **Git**, **GitHub CLI (`gh`)**, **PowerShell**, **Salesforce CLI (`sf`)**, and **Copado** pipelines.
 
 ### Cloud Prism Proof
-![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20%7C%20%232%20Global%20(3%2C790%20XP)-00A1E0?style=for-the-badge)
-![Learn LWC](https://img.shields.io/badge/Learn%20LWC-In%20Progress%20%7C%20%2317%20All--Time%20(351%20XP)-0A66C2?style=for-the-badge)
+[![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20%7C%20%232%20Global%20(3%2C790%20XP)-00A1E0?style=for-the-badge)](https://www.learn-apex.com/leaderboard/xp?t=global)
+[![Learn LWC](https://img.shields.io/badge/Learn%20LWC-In%20Progress%20%7C%20%2317%20All--Time%20(351%20XP)-0A66C2?style=for-the-badge)](https://www.learn-lwc.com/profile)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/marai51/marai51/main/assets/learn-apex.png" alt="Learn Apex - 100% completed, #2 Global (3,790 XP)" width="48%" />
