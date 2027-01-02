@@ -1,7 +1,7 @@
 <div align="center">
 
 ## Manish Rai
-**Salesforce Developer &middot; Admin, Apex, LWC, Integrations &amp; Service Cloud**
+**Salesforce Developer &middot; Service Cloud, Apex, LWC, Integrations &amp; Data Automation**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marai51-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marai51/)
 [![Trailblazer](https://img.shields.io/badge/Trailblazer-marai51-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/marai51)
@@ -11,50 +11,61 @@
 
 ---
 
-As a Salesforce Developer at Wipro with 4.5+ years of enterprise CRM experience, I focus on building scalable Service Cloud backends, bulkified Apex, Lightning Web Components (LWC), integrations, and automated data pipelines. Currently preparing for a Senior Salesforce Developer role and targeting a 30-day *Enterprise Service & Escalation Hub* architecture.
+Salesforce Developer at **Wipro** (since July 2022, **4.5+ years**) building enterprise **Service Cloud** , bulkified **Apex**, **LWC**, integrations, and automated **Data Loader CLI** pipelines—with verified execution across **10 production batch job migrations**, **85%+ Apex test coverage**, and **#2 Global** ranking on Learn Apex.
 
-## Key Skills and Experience
+## Measurable Impact
 
-- **Salesforce Development:** Proficient in bulkified Apex classes and triggers, Asynchronous Apex (Queueable, Batch, Finalizer chains), Flows, and Lightning Web Components (LWC).
-- **Service Cloud &amp; Platform:** Case management, Email-to-Case, chatbot, CTI integrations, security/sharing design, and declarative automation.
-- **Query Writing:** Skilled in SOQL and SOSL for efficient data retrieval and governor-limit optimization.
-- **Integrations:** Experienced with REST/SOAP APIs, External Client Apps, OAuth2/JWT Bearer auth flows, and MuleSoft-aligned patterns.
-- **Data Management &amp; Pipelines:** Adept with Data Loader CLI (v54 &rarr; v67 migrations), Windows Task Scheduler automation, and payload validation.
-- **Deployment &amp; DevOps:** Copado CI/CD, Git/GitHub workflows, metadata release management, and legacy Change Sets support.
-- **Administrative &amp; Marketing Tasks:** Profiles, roles, sharing rules, page layouts, validation rules, approval processes, and Pardot campaign/form workflows.
+- **Automated Data Pipelines (v54 &rarr; v67):** Migrated **10 automated Data Loader CLI batch jobs** from v54 to v65 and architected headless **v67** pipelines using External Client Apps, RS256 JWT Bearer auth, and Windows Task Scheduler—eliminating manual credential handling and stabilizing scheduled enterprise loads.
+- **Enterprise Service Cloud Delivery:** Engineered and maintained production **Apex classes, Triggers, Flows, LWC, Email-to-Case, chatbot, and CTI integrations** for the Edward Jones Service Cloud platform, maintaining **85%+ code coverage** and governor-limit safety.
+- **Pardot Campaign Migration:** Delivered landing pages, web forms, and email templates during a ~1-year Yokogawa engagement, migrating legacy assets cleanly into structured marketing campaigns.
 
-## Technical Proficiencies
+## Featured Projects
 
-- **Programming Languages:** Apex, JavaScript (ES6+), HTML5, CSS3, PowerShell
-- **Salesforce Skills:** Service Cloud, Sales Cloud, Data 360 (Data Cloud), Agentforce, Consumer Goods Cloud, Apex Classes &amp; Triggers, DML, SOQL, SOSL, Test Classes, Asynchronous Apex, REST/SOAP APIs, Flows, LWC, Pardot
-- **Tools:** Salesforce CLI, VS Code, Data Loader CLI, Workbench, Copado, Git &amp; GitHub, Postman, JIRA, Client AutoSys
+- **[Enterprise Service &amp; Escalation Hub](https://github.com/marai51)** *(Pin &amp; link repo once pushed)*
+  - **Problem:** High-volume Service Cloud case escalations need predictable routing, SLA tracking, and bulk-safe Apex processing.
+  - **Solution:** Designed a modular architecture combining bulkified triggers, async Queueable/Finalizer chains, and reactive LWC escalation views *(add architecture diagram image here)*.
+  - **Result:** Clean separation of concerns across Service Cloud automation, UI, and integration layers built for enterprise interview walkthroughs.
+- **[Senior Salesforce Developer Revision Repo](https://github.com/marai51)** *(Pin &amp; link repo once pushed)*
+  - **Problem:** Senior interviews test real-world trade-offs across Apex, LWC, async limits, and integrations under time pressure.
+  - **Solution:** Structured notes, JS/LWC drills, and production-style patterns (`ImplementationProjectTriggerHandler`, factory functions, immutable state updates, JSON allowlisting).
+  - **Result:** Self-contained reference backing **100% completion on Learn Apex (823/821 tasks, #2 Global)** and completed **Learn LWC** foundations.
+
+## Proof &amp; Benchmarks
+
+[![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20%7C%20%232%20Global%20(3%2C790%20XP)-00A1E0?style=for-the-badge)](https://www.learn-apex.com/leaderboard/xp?t=global)
+[![Learn LWC](https://img.shields.io/badge/Learn%20LWC-Completed-0A66C2?style=for-the-badge)](https://www.learn-lwc.com/profile)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/marai51/marai51/main/assets/learn-apex.png" alt="Learn Apex - 100% completed, #2 Global (3,790 XP)" width="48%" />
+  <img src="https://raw.githubusercontent.com/marai51/marai51/main/assets/learn-lwc.png" alt="Learn LWC - Completed" width="48%" />
+</p>
+
+## Technical Stack
+
+- **Languages &amp; Querying:** Apex, JavaScript (ES6+), HTML5, CSS3, SOQL, SOSL, PowerShell
+- **Salesforce Platform:** Service Cloud, Data 360 (Data Cloud), Agentforce, Consumer Goods Cloud, LWC, Flows, Pardot
+- **Integrations &amp; DevOps:** REST/SOAP APIs, External Client Apps, OAuth2/JWT Bearer, Salesforce CLI, Data Loader CLI, Copado, Git &amp; GitHub, VS Code, Postman
 
 ## Certifications
 
-- Salesforce Certified Platform Administrator
 - Salesforce Certified Platform Developer I
-- Salesforce Certified Service Cloud Consultant
-- Salesforce Certified Sales Cloud Consultant
+- Salesforce Certified Platform Administrator
 - Salesforce Certified Data 360 Consultant (Data Cloud)
 - Salesforce Certified Agentforce Specialist
 - Salesforce Certified MuleSoft Developer
 - Salesforce Certified Consumer Goods Cloud
 - Copado Certified
 
-## Community &amp; Recognition
+## Highlights &amp; Education
 
-- Triple Star Ranger (318 badges) &middot; Agentblazer Champion '25 &middot; Supermums Admin Mentor
+- **Recognition:** Triple Star Ranger (318 badges) &middot; Agentblazer Champion '25 &middot; Customer Champ Runner-Up (Wipro)
+- **Mentoring:** Volunteer Salesforce Admin Mentor (**Supermums**)
+- **Education:** B.Tech in Mechanical Engineering &mdash; Dr. A.P.J. Abdul Kalam Technical University
 
-## Education
+---
 
-- **B.Tech in Mechanical Engineering** &mdash; Dr. A.P.J. Abdul Kalam Technical University
+<div align="center">
 
-## Proof &amp; Practice
+**Open to Senior Salesforce Developer opportunities** &middot; Connect on [LinkedIn](https://www.linkedin.com/in/marai51/) or explore my [Trailblazer Profile](https://www.salesforce.com/trailblazer/marai51).
 
-[![Learn Apex](https://img.shields.io/badge/Learn%20Apex-100%25%20%7C%20%232%20Global%20(3%2C790%20XP)-00A1E0?style=for-the-badge)](https://www.learn-apex.com/leaderboard/xp?t=global)
-[![Learn LWC](https://img.shields.io/badge/Learn%20LWC-In%20Progress%20%7C%20%2317%20All--Time%20(351%20XP)-0A66C2?style=for-the-badge)](https://www.learn-lwc.com/profile)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/marai51/marai51/main/assets/learn-apex.png" alt="Learn Apex - 100% completed, #2 Global (3,790 XP)" width="48%" />
-  <img src="https://raw.githubusercontent.com/marai51/marai51/main/assets/learn-lwc.png" alt="Learn LWC - Level 5 Iron (351 XP)" width="48%" />
-</p>
+</div>
